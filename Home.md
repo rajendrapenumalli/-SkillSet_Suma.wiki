@@ -12,7 +12,7 @@
 * Python
 
 ### Tools
-INFORMATICA/ETL Tool Mandatory 
+INFORMATICA Tool Mandatory 
 
 ### Tools:
 * Exposure in CI tools like Jenkins, Bamboo etc. [N 2 I]
