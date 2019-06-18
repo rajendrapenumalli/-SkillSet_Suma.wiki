@@ -7,6 +7,10 @@
 * Unix Shell Scripting [N 2 I]
 * Unix Basic Commands [N 2 I]
 
+### Languages:
+* Core Java, spring
+* Python
+
 ### Tools
 INFORMATICA/ETL Tool Mandatory 
 
